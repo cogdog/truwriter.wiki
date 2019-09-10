@@ -12,3 +12,6 @@
 * install/activate Widget Importer & Exporter plugin https://wordpress.org/plugins/widget-importer-exporter/
 * Run **Tools** -> **Widget Importer & Exporter** and import the date file  https://github.com/cogdog/truwriter/blob/master/data/writer-widgets.wie
 * deactivate / uninstall Widget Importer & Exporter plugin
+
+## Flush Rewrite
+* from **Settings** -> **Permalinks** just Save to force a flush of rewrite rules
